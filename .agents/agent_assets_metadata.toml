@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "UIBUnGJQT9rqeSvhMwI0P"
+uri = "file://artifacts/auth-app/assets/images/icon.png"
+type = "image"
+title = "auth app icon"

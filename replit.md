@@ -16,6 +16,22 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### Auth App (Mobile — Expo)
+- **Path**: `artifacts/auth-app/`
+- **Preview**: `/` (root)
+- **Stack**: Expo + React Native + TypeScript
+- **Features**: Login, Signup, Home page with logged-in user name
+- **State**: AsyncStorage for user persistence, React Context for auth state
+- **Screens**:
+  - `app/login.tsx` — Login screen
+  - `app/signup.tsx` — Signup screen
+  - `app/(tabs)/index.tsx` — Home screen (shows user name, profile info, logout)
+- **Auth**: `context/AuthContext.tsx` — custom auth with AsyncStorage
+- **Components**: `AuthInput`, `AuthButton`
+- **Theme**: Indigo/purple palette defined in `constants/colors.ts`
+
 ## Key Commands
 
 - `pnpm run typecheck` — full typecheck across all packages
